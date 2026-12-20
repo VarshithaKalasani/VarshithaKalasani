@@ -72,7 +72,7 @@
 - 🥉 Top 3 in a hackathon for SmartQueue
 - 🏅 Top 25 among approximately 220 participants in Suntek Corp DSA Program
 - 🚀 Top 50 in a hackathon for NavAI
-- 📊 PwC Advisory Launchpad Program — 957/1000
+- 📊 PwC Advisory Launchpad Program 
 - 💡 Around 400 LeetCode problems solved
 
 ## 📜 Certifications
